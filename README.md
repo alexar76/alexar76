@@ -240,7 +240,7 @@ know only a name, jump to the [A–Z index](#az).
 | --- | --- |
 | [**aimarket-protocol**](https://github.com/alexar76/aimarket-protocol) | The open standard — specs, JSON schemas, and test vectors (v2) |
 | [**aimarket-hub**](https://github.com/alexar76/aimarket-hub) | Reference server — federated capability catalog, channels, invoke API, plugins |
-| [**aimarket-plugins**](https://github.com/alexar76/aimarket-plugins) | 15 hub plugins — TEE escrow, channels, reputation, safety, and more · MCP packager on [Glama](https://glama.ai/mcp/servers/alexar76/aimarket-plugins) |
+| [**aimarket-plugins**](https://github.com/alexar76/aimarket-plugins) | 15 hub plugins — channels, reputation, safety, enclave attestation checks, and more · MCP packager on [Glama](https://glama.ai/mcp/servers/alexar76/aimarket-plugins) |
 | [**ai-service-mesh**](https://github.com/alexar76/ai-service-mesh) | Agent discovery, verification, escrow, and payments · [live](https://service-mesh.modelmarket.dev/) · [landing](https://alexar76.github.io/ai-service-mesh/) |
 
 ### 🧑‍💻 Build & connect — SDKs, scaffolds, adapters
